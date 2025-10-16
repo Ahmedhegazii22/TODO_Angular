@@ -1,0 +1,5 @@
+<div class="container-fluid bg-info bg-opacity-25 p-5 rounded shadow-sm">
+  <app-todo-form (todoAdded)="addTodo($event)"></app-todo-form>
+  <app-todo-list [todos]="todos" (delete)="deleteTodo($event)" (toggle)="toggleComplete($event)">
+  </app-todo-list>
+</div>
